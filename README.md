@@ -5,11 +5,13 @@
 <picture> <img align="right" src="[https://drive.google.com/file/d/1cZiKHQYII3sTxQVv2nSuq5S27J5Hz7O8/view?usp=sharing]" width = 250px></picture>
 ## About Me
 
-Hello! I'm Priyanshu, a passionate Full Stack Developer with a keen interest in Machine Learning. I specialize in Back-end Web Development.
+Hi, I'm Priyanshu. Beyond my work, I love exploring open-source projects, reading books, and connecting with communities where people build and learn together. You can also find me in the Entire Discord community.
+
+I'm a Founding Engineer at [Adleia Labs](https://adleia.com/#team).
 
 ## 👇 Few things about me
-- 🌱 I’m currently learning more about Machine Learning and exploring new technologies.
-- 💬 Ask me about Back-end Development, Generative AI, or anything related to Full Stack Development.
+- 🌱 I’m currently learning more about Machine Learning and exploring new technologies. I’m reading the Machine Learning Production System book.
+- 💬 Ask me about Back-end Development, Generative AI, Software Architecture, System Design, or anything related to Full Stack Development.
 - 📫 How to reach me: [My Email](work.priyanshu085@gmail.com).
 - 🟥 Visit my website: [My Portfolio](https://priyanshu085.tech).
 - 😄 Pronouns: He/Him.
